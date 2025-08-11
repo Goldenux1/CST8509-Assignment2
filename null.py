@@ -7,7 +7,7 @@ def null_agent():
 
     total_reward = 0
     episode_length = 0
-    max_episodes = 5
+    max_episodes = 50
 
     for episode in range(max_episodes):
         done = False
